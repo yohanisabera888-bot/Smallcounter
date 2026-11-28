@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Small Counter: Budget Kitchen Gadgets for Small Kitchens</title>
+<meta name="description" content="Research-based picks of affordable kitchen gadgets for small kitchens and apartments, with named sources and Amazon price links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7F8; --ink:#17233A; --muted:#4A5873; --line:#D5DCE2; --accent:#2457D6; --accent-ink:#FFFFFF; --tape:#F2C230; --tick:#17233A;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F1726; --ink:#E8EDF5; --muted:#A5B2C8; --line:#26334B; --accent:#7FA2FF; --accent-ink:#0F1726;}
+}
+:root[data-theme="dark"]{--bg:#0F1726; --ink:#E8EDF5; --muted:#A5B2C8; --line:#26334B; --accent:#7FA2FF; --accent-ink:#0F1726;}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.0625rem;line-height:1.65}
+.tape{height:26px;background-color:var(--tape);
+  background-image:repeating-linear-gradient(90deg,var(--tick) 0 1px,transparent 1px 10px),repeating-linear-gradient(90deg,var(--tick) 0 1px,transparent 1px 50px);
+  background-size:100% 8px,100% 16px;background-position:left bottom,left bottom;background-repeat:no-repeat}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.site{display:flex;justify-content:space-between;align-items:baseline;padding:1.25rem 0 0}
+.brand{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:-.01em}
+header.site a{color:var(--muted);font-size:.95rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0}
+h1{font-weight:800;font-size:clamp(2.4rem,9vw,4rem);margin:3rem 0 1rem}
+.lede{font-size:1.2rem;color:var(--muted);max-width:34rem;margin:0 0 1.75rem}
+.go{display:inline-block;background:var(--accent);color:var(--accent-ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;padding:.75rem 1.25rem;border-radius:6px;text-decoration:none}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h2{font-weight:800;font-size:1.75rem;margin:4rem 0 .5rem}
+.note{color:var(--muted);margin:0 0 1.5rem}
+.pick{border-top:1px solid var(--line);padding:1.5rem 0}
+.pick:last-of-type{border-bottom:1px solid var(--line)}
+.pick h3{font-weight:600;font-size:1.3rem;margin-bottom:.4rem}
+.pick p{margin:0 0 .6rem;max-width:36rem}
+.best{color:var(--muted);font-style:italic}
+.buy{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:.95rem}
+.how{max-width:36rem}
+footer{margin:4rem 0 2rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer p{margin:0 0 .6rem}
+.doc{display:none}
+.doc:target{display:block}
+body:has(.doc:target) #home{display:none}
+.doc h2{margin-top:3rem}
+.doc h3{font-weight:600;font-size:1.15rem;margin:1.5rem 0 .4rem}
+.doc p{max-width:36rem;margin:0 0 .8rem}
+.back{display:inline-block;margin-top:1rem}
+.doc ul{max-width:36rem;padding-left:1.25rem;margin:0 0 1rem}
+.doc li{margin-bottom:.4rem}
+.scroll{overflow-x:auto;margin:1rem 0 1.5rem}
+.doc table{border-collapse:collapse;width:100%;min-width:30rem;font-size:.97rem}
+.doc th,.doc td{text-align:left;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+.doc th{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.doc{max-width:44rem}
+nav a,footer a{margin-right:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1rem;margin-bottom:1rem}
+.card{border:1px solid var(--line);border-radius:10px;padding:1rem;display:flex;flex-direction:column}
+.ph{height:7rem;border-radius:8px;display:grid;place-items:center;font-size:2.6rem;margin-bottom:.8rem;background:color-mix(in srgb,var(--accent) 12%,var(--bg))}
+.badge{align-self:flex-start;background:var(--tape);color:#17233A;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:.85rem;padding:.15rem .6rem;border-radius:99px;margin-bottom:.5rem}
+.card h3{font-size:1.15rem;margin-bottom:.4rem}
+.card p{margin:0 0 .6rem;font-size:.97rem}
+.card dl{margin:0 0 .6rem;font-size:.92rem}
+.card dt{float:left;clear:left;color:var(--muted);margin-right:.4rem}
+.card dt::after{content:":"}
+.card dd{margin:0}
+.chk{color:var(--muted);font-style:italic}
+.btn{margin-top:auto;text-align:center;background:var(--accent);color:var(--accent-ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600;padding:.7rem 1rem;border-radius:6px;text-decoration:none}
+table.cmp{border-collapse:collapse;width:100%;min-width:46rem;font-size:.92rem}
+table.cmp th,table.cmp td{text-align:left;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp th{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:600}
+@media (max-width:30rem){h1{margin-top:2rem}.wrap{padding:0 1rem}}
+</style>
+</head>
+<body>
+<div class="tape" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="site">
+    <span class="brand">Small Counter</span>
+    <nav><a href="#picks">Picks</a> <a href="#compare">Compare</a> <a href="#about">About</a></nav>
+  </header>
+
+  <main id="home">
+    <h1>Kitchen gadgets that earn their drawer space.</h1>
+    <p class="lede">Research-based budget picks, aimed at under $30, for small kitchens and shared apartments.</p>
+    <a class="go" href="#picks">See the picks</a>
+
+    <h2 id="picks">Ten budget kitchen gadgets worth the room</h2>
+    <p class="note">Every note below comes from a named source. Prices change often, so confirm the current price on Amazon. <a href="#small-apartment-guide">Read the guide for small apartments.</a></p>
+    <div class="grid">
+<article class="card"><div class="ph" aria-hidden="true">⚖️</div><span class="badge">Best budget scale</span><h3>Amazon Basics digital kitchen scale</h3><p>Engadget named it its best scale and called the price hard to beat.</p><dl><dt>Price</dt><dd>Under $11</dd><dt>Source</dt><dd><a href="https://www.engadget.com/home/kitchen-tech/best-kitchen-tech-gadgets-small-appliances-124515179.html" rel="noopener" target="_blank">Engadget</a></dd></dl><p class="chk">Check before buying: capacity and units (grams or ounces).</p><a class="btn" href="https://www.amazon.com/s?k=amazon+basics+digital+kitchen+scale" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">📦</div><h3>Budget vacuum sealer</h3><p>Vacuum sealers are now cheap enough for most home cooks.</p><dl><dt>Price</dt><dd>About $10 for basic models</dd><dt>Source</dt><dd><a href="https://www.engadget.com/home/kitchen-tech/best-cheap-kitchen-gadgets-130049897.html?src=rss" rel="noopener" target="_blank">Engadget</a></dd></dl><p class="chk">Check before buying: whether bags are included and the unit’s size.</p><a class="btn" href="https://www.amazon.com/s?k=handheld+vacuum+sealer" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🔪</div><h3>Handheld knife sharpener</h3><p>Engadget’s budget guide features one with a comfortable handle.</p><dl><dt>Price</dt><dd>Under $30</dd><dt>Source</dt><dd><a href="https://www.engadget.com/home/kitchen-tech/best-cheap-kitchen-gadgets-130049897.html?src=rss" rel="noopener" target="_blank">Engadget</a></dd></dl><p class="chk">Check before buying: which knife types it supports.</p><a class="btn" href="https://www.amazon.com/s?k=handheld+knife+sharpener" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🥣</div><h3>Stasher silicone stretch lids</h3><p>Won a 2026 Good Housekeeping Kitchen Award for leak-test scores, per Gadget Review.</p><dl><dt>Price</dt><dd>Check Amazon</dd><dt>Source</dt><dd><a href="https://www.gadgetreview.com/viral-kitchen-gadgets-that-save-you-time-money" rel="noopener" target="_blank">Gadget Review</a></dd></dl><p class="chk">Check before buying: which sizes come in the set.</p><a class="btn" href="https://www.amazon.com/s?k=stasher+silicone+stretch+lids" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🍪</div><h3>Reusable silicone baking mat</h3><p>Listed as non-stick, half-sheet size, and heat-resistant to 480°F.</p><dl><dt>Price</dt><dd>Check Amazon</dd><dt>Source</dt><dd><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></dd></dl><p class="chk">Check before buying: that the size matches your pans.</p><a class="btn" href="https://www.amazon.com/s?k=silicone+baking+mat+half+sheet" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🥕</div><h3>Fullstar vegetable chopper</h3><p>Appears on a 2026 list of Amazon best-sellers.</p><dl><dt>Price</dt><dd>Check Amazon</dd><dt>Source</dt><dd><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></dd></dl><p class="chk">Check before buying: blade options and storage size.</p><a class="btn" href="https://www.amazon.com/s?k=fullstar+vegetable+chopper" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🍳</div><h3>Lodge pre-seasoned cast iron skillet</h3><p>Listed as ready to use out of the box.</p><dl><dt>Price</dt><dd>Check Amazon</dd><dt>Source</dt><dd><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></dd></dl><p class="chk">Check before buying: pan diameter and weight.</p><a class="btn" href="https://www.amazon.com/s?k=lodge+pre-seasoned+cast+iron+skillet" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🌡️</div><h3>Budget meat thermometer</h3><p>An affordable model appears on a 2026 best-seller list.</p><dl><dt>Price</dt><dd>Check Amazon</dd><dt>Source</dt><dd><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></dd></dl><p class="chk">Check before buying: temperature range and read speed.</p><a class="btn" href="https://www.amazon.com/s?k=instant+read+meat+thermometer" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🧲</div><span class="badge">Space-saving pick</span><h3>Magnetic wall-mounted knife strip</h3><p>Named a top space-saving gadget in a sourcing guide.</p><dl><dt>Price</dt><dd>Check Amazon</dd><dt>Source</dt><dd><a href="https://www.globalsources.com/knowledge/top-kitchen-gadgets/" rel="noopener" target="_blank">Global Sources</a></dd></dl><p class="chk">Check before buying: strip length and mounting hardware.</p><a class="btn" href="https://www.amazon.com/s?k=magnetic+knife+strip+wall+mount" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+<article class="card"><div class="ph" aria-hidden="true">🍝</div><span class="badge">Space-saving pick</span><h3>Collapsible silicone colander</h3><p>Collapsible silicone tools are called essential for small homes.</p><dl><dt>Price</dt><dd>Check Amazon</dd><dt>Source</dt><dd><a href="https://www.globalsources.com/knowledge/top-kitchen-gadgets/" rel="noopener" target="_blank">Global Sources</a></dd></dl><p class="chk">Check before buying: folded size and capacity.</p><a class="btn" href="https://www.amazon.com/s?k=collapsible+silicone+colander" rel="sponsored noopener" target="_blank">Check price on Amazon</a></article>
+    </div>
+    <h2 id="compare">Compare the picks side by side</h2>
+    <p class="note">Badges appear only where a source supports them. We haven’t awarded a “Best Overall,” because no source ranks these different gadgets against each other.</p>
+    <div class="scroll"><table class="cmp"><thead><tr><th>Gadget</th><th>Price</th><th>What the source says</th><th>Source</th><th>Check before buying</th></tr></thead><tbody>
+<tr><td>Amazon Basics digital kitchen scale</td><td>Under $11</td><td>Engadget named it its best scale and called the price hard to beat.</td><td><a href="https://www.engadget.com/home/kitchen-tech/best-kitchen-tech-gadgets-small-appliances-124515179.html" rel="noopener" target="_blank">Engadget</a></td><td>Capacity and units (grams or ounces)</td></tr>
+<tr><td>Budget vacuum sealer</td><td>About $10 for basic models</td><td>Vacuum sealers are now cheap enough for most home cooks.</td><td><a href="https://www.engadget.com/home/kitchen-tech/best-cheap-kitchen-gadgets-130049897.html?src=rss" rel="noopener" target="_blank">Engadget</a></td><td>Whether bags are included and the unit’s size</td></tr>
+<tr><td>Handheld knife sharpener</td><td>Under $30</td><td>Engadget’s budget guide features one with a comfortable handle.</td><td><a href="https://www.engadget.com/home/kitchen-tech/best-cheap-kitchen-gadgets-130049897.html?src=rss" rel="noopener" target="_blank">Engadget</a></td><td>Which knife types it supports</td></tr>
+<tr><td>Stasher silicone stretch lids</td><td>Check Amazon</td><td>Won a 2026 Good Housekeeping Kitchen Award for leak-test scores, per Gadget Review.</td><td><a href="https://www.gadgetreview.com/viral-kitchen-gadgets-that-save-you-time-money" rel="noopener" target="_blank">Gadget Review</a></td><td>Which sizes come in the set</td></tr>
+<tr><td>Reusable silicone baking mat</td><td>Check Amazon</td><td>Listed as non-stick, half-sheet size, and heat-resistant to 480°F.</td><td><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></td><td>That the size matches your pans</td></tr>
+<tr><td>Fullstar vegetable chopper</td><td>Check Amazon</td><td>Appears on a 2026 list of Amazon best-sellers.</td><td><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></td><td>Blade options and storage size</td></tr>
+<tr><td>Lodge pre-seasoned cast iron skillet</td><td>Check Amazon</td><td>Listed as ready to use out of the box.</td><td><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></td><td>Pan diameter and weight</td></tr>
+<tr><td>Budget meat thermometer</td><td>Check Amazon</td><td>An affordable model appears on a 2026 best-seller list.</td><td><a href="https://shop.mentalfloss.com/article/ec-test-new" rel="noopener" target="_blank">Mental Floss Shop</a></td><td>Temperature range and read speed</td></tr>
+<tr><td>Magnetic wall-mounted knife strip</td><td>Check Amazon</td><td>Named a top space-saving gadget in a sourcing guide.</td><td><a href="https://www.globalsources.com/knowledge/top-kitchen-gadgets/" rel="noopener" target="_blank">Global Sources</a></td><td>Strip length and mounting hardware</td></tr>
+<tr><td>Collapsible silicone colander</td><td>Check Amazon</td><td>Collapsible silicone tools are called essential for small homes.</td><td><a href="https://www.globalsources.com/knowledge/top-kitchen-gadgets/" rel="noopener" target="_blank">Global Sources</a></td><td>Folded size and capacity</td></tr>
+</tbody></table></div>
+    <h2>How we choose</h2>
+    <p class="how">We don’t test products ourselves. We read published reviews and best-seller lists and link to each one. <a href="#how-we-review">See our full review process.</a></p>
+  </main>
+
+  <section class="doc" id="about">
+    <h2>About Small Counter</h2>
+    <p>Small Counter is an independent guide to affordable kitchen gadgets for small kitchens, apartments, and tight budgets in the US.</p>
+    <p>We don’t test products ourselves. We read published reviews and best-seller lists, tell you where each claim comes from, and link to the product so you can check the details yourself.</p>
+    <a class="back" href="#">Back to the home page</a>
+  </section>
+
+  <section class="doc" id="contact">
+    <h2>Contact</h2>
+    <p>Questions, corrections, or a product we should look at? Email <a href="mailto:johnaddis24g@gmail.com">johnaddis24g@gmail.com</a>.</p>
+    <p>If something on this site is wrong, tell us and we will fix it.</p>
+    <a class="back" href="#">Back to the home page</a>
+  </section>
+
+  <section class="doc" id="how-we-review">
+    <h2>How we review products</h2>
+    <p>Small Counter does not run its own product tests. Here is what we do instead:</p>
+    <ul><li>We take claims only from named publications and link to each one.</li><li>We show a price only when a source states it. Otherwise we say “Check Amazon.”</li><li>We add a badge, like “Best budget scale,” only when a source supports it.</li><li>“Check before buying” lists details to confirm on the product page. They are prompts, not claims about the product.</li><li>We fix mistakes when readers report them.</li></ul>
+    <a class="back" href="#">Back to the home page</a>
+  </section>
+
+  <section class="doc" id="affiliate-disclosure">
+    <h2>Affiliate disclosure</h2>
+    <p>Links to Amazon on this site are affiliate links. If you click one and buy something, we may earn a commission at no extra cost to you.</p>
+    <p>Commissions do not decide which products we list or how we describe them.</p>
+    <a class="back" href="#">Back to the home page</a>
+  </section>
+
+  <section class="doc" id="small-apartment-guide">
+    <h2>Best kitchen gadgets under $30 for small apartments</h2>
+    <p>In a small kitchen, every gadget has to earn the space it takes. Before buying anything, we ask three questions:</p>
+    <ul>
+      <li>Does it replace something you keep buying, like parchment paper or plastic wrap?</li>
+      <li>Can it hang on a wall, fold flat, or fit in a drawer you already have?</li>
+      <li>Will you use it every week, not just once?</li>
+    </ul>
+    <h3>The short list</h3>
+    <p>These seven picks pass those questions on paper. We haven’t tested them ourselves. The notes come from published reviews and buyer ratings, and the sources are listed in the footer.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Gadget</th><th>What it does for a small kitchen</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Digital kitchen scale</td><td>Replaces bulky measuring cups for baking and portions</td><td>Under $11, per Engadget</td></tr>
+          <tr><td>Budget vacuum sealer</td><td>Keeps meat and herbs fresh longer in a small freezer</td><td>About $10 for basic models, per Engadget</td></tr>
+          <tr><td>Handheld knife sharpener</td><td>Keeps the knives you own sharp instead of buying new ones</td><td>Under $30, per Engadget</td></tr>
+          <tr><td>Silicone stretch lids</td><td>Replace stacks of plastic containers and wrap</td><td>Check current price</td></tr>
+          <tr><td>Silicone baking mat</td><td>Replaces parchment paper, and stores flat</td><td>Check current price</td></tr>
+          <tr><td>Magnetic knife strip</td><td>Clears a knife block or drawer by moving knives to the wall</td><td>Check current price</td></tr>
+          <tr><td>Collapsible silicone colander</td><td>Folds flat after use</td><td>Check current price</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>What to skip</h3>
+    <p>Skip gadgets that do one narrow job and need their own drawer, like novelty slicers and corers. Choose tools that do several jobs or fold away.</p>
+    <h3>If you can only buy one</h3>
+    <p>Start with the digital scale. It’s one of the cheapest items here, takes almost no room, and makes baking and portioning more accurate.</p>
+    <p><a href="#picks">See all ten picks with buy links</a></p>
+    <a class="back" href="#">Back to the home page</a>
+  </section>
+
+  <section class="doc" id="privacy">
+    <h2>Privacy policy</h2>
+    <p>Effective November 2026.</p>
+    <h3>What this site collects</h3>
+    <p>This site has no accounts or forms, and it doesn’t set its own cookies or run analytics. When the page loads, the site’s host and Google Fonts, which supplies the typefaces, may receive your IP address and browser details.</p>
+    <h3>Affiliate links</h3>
+    <p>Links to Amazon are affiliate links. If you click one and make a qualifying purchase, we may earn a commission at no extra cost to you. Amazon may set its own cookies once you reach its site, so see Amazon’s privacy notice for how it handles your data.</p>
+    <h3>Changes</h3>
+    <p>If we add analytics or an email sign-up later, we’ll update this page first.</p>
+    <h3>Contact</h3>
+    <p>Questions about this policy: <a href="mailto:johnaddis24g@gmail.com">johnaddis24g@gmail.com</a></p>
+    <a class="back" href="#">Back to the picks</a>
+  </section>
+
+  <footer>
+    <p><a href="#about">About</a> <a href="#contact">Contact</a> <a href="#how-we-review">How we review</a> <a href="#affiliate-disclosure">Affiliate disclosure</a> <a href="#privacy">Privacy policy</a></p>
+    <p>Some links on this site may earn a commission at no extra cost to you.</p>
+    <p>Sources: Engadget, Gadget Review, Good Housekeeping, Mental Floss, and Global Sources. Last updated November 2026.</p>
+  </footer>
+</div>
+<script>
+(function(){var T={about:["About","Who runs Small Counter and how this research-based kitchen gadget guide works."],contact:["Contact","Contact Small Counter with questions or corrections."],"how-we-review":["How we review products","How Small Counter picks kitchen gadgets: named sources, no claimed testing, cited prices only."],"affiliate-disclosure":["Affiliate disclosure","How Small Counter earns commissions from Amazon affiliate links."],privacy:["Privacy policy","What data Small Counter and its affiliate links collect."],"small-apartment-guide":["Best kitchen gadgets under $30 for small apartments","A guide to space-saving, budget kitchen gadgets for small apartments, with named sources."]};
+var d=document.querySelector("meta[name=description]"),t0=document.title,d0=d.content;
+function u(){var x=T[location.hash.slice(1)];document.title=x?x[0]+" | Small Counter":t0;d.content=x?x[1]:d0}
+addEventListener("hashchange",u);u()})();
+</script>
+</body>
+</html>
